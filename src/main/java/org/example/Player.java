@@ -13,10 +13,10 @@ public class Player {
         this.water = water;
     }
 
-    int getHealth() {return this.health;}
-    int getEnergy() {return this.energy;}
-    int getFood() {return this.food;}
-    int getWater() {return this.water;}
+   public int getHealth() {return this.health;}
+   public int getEnergy() {return this.energy;}
+   public int getFood() {return this.food;}
+   public int getWater() {return this.water;}
 
     public void consumeFood(int amount) {
         this.food -= amount;
@@ -28,7 +28,7 @@ public class Player {
         if (this.water < 0) this.water = 0;
     }
 
-    boolean isAlive() {
+   public boolean isAlive() {
         return (health > 0 && food > 0 && water > 0);
     }
 }
