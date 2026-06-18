@@ -1,10 +1,10 @@
 package org.example;
 
 public class Module {
-    int oxygen;
-    int food;
-    int water;
-    int energy;
+   private int oxygen;
+   private int food;
+   private int water;
+   private int energy;
 
     Module(int oxygen, int food, int water, int energy) {
         this.oxygen = oxygen;
